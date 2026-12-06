@@ -3,6 +3,7 @@
 The Java Swing Defense System project includes:
 
 - Helicopter Defense Unit
+- Helicopter controller GUI
 - Tank Defense Unit
 - SubMarine Defense Unit
 - Main Controller GUI
