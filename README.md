@@ -16,10 +16,10 @@ A desktop-based Defense Management System developed using **Java Swing** and **N
 ## 📸 Application Screenshots
 
 ### Main Controller Interface
-![Main Controller](screenshots/main-controller.png)
+![Main Controller](main-controller.png)
 
 ### Defense Units
-![Defense Units](screenshots/defense-units.png)
+![Defense Units](defense-units.png)
 
 > Screenshots will be displayed here after adding the images to the `screenshots` folder.
 
