@@ -1,14 +1,3 @@
-## Project Development Update
-
-The Java Swing Defense System project includes:
-
-- Helicopter Defense Unit
-- Tank Defense Unit
-- SubMarine Defense Unit
-- Main Controller GUI
-- Observer Design Pattern
-- Inter-GUI Communication
-=======
 # 🛡️ Java Swing Defense System
 
 A desktop-based Defense Management System developed using **Java Swing** and **NetBeans IDE**. This project demonstrates object-oriented programming, GUI development, the Observer Design Pattern, and communication between multiple interfaces.
