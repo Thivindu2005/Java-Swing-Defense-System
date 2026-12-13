@@ -115,7 +115,7 @@ This project was developed to practice and demonstrate:
 **Thivindu Thenuja**
 
 - GitHub: [@Thivindu2005](https://github.com/Thivindu2005)
-- Project Repository: [Java Swing Defense System](https://github.com/Thivindu2005/Java-Swing-Defense-System)
+- Project Repository: https://github.com/Thivindu2005/Java-Swing-Defense-System
 
 ---
 
